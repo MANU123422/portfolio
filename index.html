@@ -4,25 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio professionnel d'Emmanuel GNOPROU, informaticien spécialisé en réseaux, télécommunications et support informatique en Côte d'Ivoire.">
+  <meta name="theme-color" content="#0e5956">
   <title>Emmanuel GNOPROU — Réseaux et télécommunications</title>
+  <meta property="og:title" content="Emmanuel GNOPROU — Réseaux et télécommunications">
+  <meta property="og:description" content="Portfolio professionnel d'Emmanuel GNOPROU : réseaux, télécommunications, sécurité et support informatique.">
+  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header class="topbar" id="accueil">
     <a class="brand" href="#accueil" aria-label="Retour à l'accueil">EG<span>.</span></a>
-    <nav class="nav" aria-label="Navigation principale">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="navigation" aria-label="Navigation principale">
       <a href="#profil">Profil</a>
       <a href="#experience">Expérience</a>
       <a href="#competences">Compétences</a>
+      <a href="#formation">Formation</a>
       <a href="#contact">Contact</a>
     </nav>
     <a class="nav-cta" href="#contact">Échangeons <span aria-hidden="true">↗</span></a>
   </header>
 
-  <main>
+  <main id="contenu">
     <section class="hero section-shell">
       <div class="hero-copy reveal">
         <p class="eyebrow"><span class="status-dot"></span> Disponible pour de nouvelles opportunités</p>
@@ -40,7 +49,7 @@
       </div>
       <div class="hero-visual reveal reveal-delay" aria-label="Portrait d'Emmanuel GNOPROU">
         <div class="portrait-frame">
-          <img src="https://media.licdn.com/dms/image/v2/D4E03AQFGILX-OkVPFA/profile-displayphoto-scale_400_400/B4EZgvu6k8GoAk-/0/1753147486541?e=1795046400&v=beta&t=hrb-pI_FKzT6YirQQCfu62yjbjLFriaSscjBO6_vLMM" alt="Portrait d'Emmanuel GNOPROU" referrerpolicy="no-referrer">
+          <img src="https://media.licdn.com/dms/image/v2/D4E03AQFGILX-OkVPFA/profile-displayphoto-scale_400_400/B4EZgvu6k8GoAk-/0/1753147486541?e=1795046400&v=beta&t=hrb-pI_FKzT6YirQQCfu62yjbjLFriaSscjBO6_vLMM" alt="Portrait d'Emmanuel GNOPROU" referrerpolicy="no-referrer" width="400" height="465" fetchpriority="high">
           <div class="portrait-label"><span>01</span><strong>Profil technique</strong><small>Réseaux · Télécoms · IT</small></div>
         </div>
         <div class="visual-note"><span>✦</span> Curieux par nature, rigoureux par méthode.</div>
@@ -119,7 +128,7 @@
     <section class="contact section-shell" id="contact">
       <div class="contact-inner">
         <div><p class="kicker">Construisons la suite</p><h2>Un besoin en réseau, en support ou en informatique&nbsp;?</h2><p class="contact-copy">Je suis ouvert aux opportunités qui me permettront d’apprendre, de contribuer et de créer une vraie valeur opérationnelle.</p></div>
-        <div class="contact-links"><a class="contact-link" href="tel:+2250700082030"><span>Téléphone</span><strong>07 00 08 20 30 <i>↗</i></strong></a><div class="contact-link"><span>Email</span><strong>Disponible sur demande</strong></div></div>
+        <div class="contact-links"><a class="contact-link" href="tel:+2250700082030"><span>Téléphone</span><strong>07 00 08 20 30 <i>↗</i></strong></a><a class="contact-link" href="https://wa.me/2250700082030" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>Discuter maintenant <i>↗</i></strong></a></div>
       </div>
     </section>
   </main>
